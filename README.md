@@ -63,9 +63,9 @@ Both modes work in the SDK's i486 target, so no device is required.
 ## Install
 
 ```bash
-scp RPMS/harbour-saildice-1.0.0-1.aarch64.rpm defaultuser@<device>:/home/defaultuser/
+scp RPMS/harbour-saildice-1.0.1-1.aarch64.rpm defaultuser@<device>:/home/defaultuser/
 ssh -t defaultuser@<device> \
-  'devel-su pkcon install-local -y /home/defaultuser/harbour-saildice-1.0.0-1.aarch64.rpm'
+  'devel-su pkcon install-local -y /home/defaultuser/harbour-saildice-1.0.1-1.aarch64.rpm'
 ```
 
 The application appears as **SailDice** in the launcher.

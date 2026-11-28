@@ -1,6 +1,6 @@
 Name:       harbour-saildice
 Summary:    Real 3D polyhedral dice roller
-Version:    1.0.0
+Version:    1.0.1
 Release:    1
 License:    MIT
 URL:        https://github.com/protongit/harbour-saildice

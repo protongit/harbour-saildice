@@ -4,6 +4,14 @@ All notable changes to SailDice are documented in this file. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-11-28
+
+### Changed
+
+- Redesigned the launcher icon in the Sailfish OS style: a saturated teal
+  tile with the characteristic large bottom-right corner and a flat white
+  isometric die.
+
 ## [1.0.0] - 2026-11-10
 
 ### Added

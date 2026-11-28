@@ -6,7 +6,7 @@ Use this page when submitting SailDice to <https://harbour.jolla.com/>.
 
 - **Name:** SailDice
 - **Package:** `harbour-saildice`
-- **Version:** 1.0.0
+- **Version:** 1.0.1
 - **Category:** Utility
 - **Developer:** protongit
 - **Source code:** https://github.com/protongit/harbour-saildice
@@ -39,7 +39,9 @@ no data collection.
 
 ## Changelog
 
-Initial public release.
+1.0.1 - Launcher icon redesigned in the Sailfish OS visual style.
+
+1.0.0 - Initial public release.
 
 - Real 3D D4, D6, D8, D10, D12 and D20 dice.
 - Up to twelve dice with independent type and color.
@@ -67,9 +69,10 @@ Initial public release.
 - `screenshots/saildice-roll.png` — main page after a roll.
 - `screenshots/saildice-config.png` — dice configuration page.
 - `screenshots/saildice-cover.png` — cover while the application is minimized.
+- `screenshots/saildice-store-cover.png` — 1080×540 store cover image.
 - `screenshots/saildice-icon-preview.png` — launcher icon preview (optional).
 
 ## Packages
 
-- `harbour-saildice-1.0.0-1.aarch64.rpm`
-- `harbour-saildice-1.0.0-1.armv7hl.rpm`
+- `harbour-saildice-1.0.1-1.aarch64.rpm`
+- `harbour-saildice-1.0.1-1.armv7hl.rpm`
